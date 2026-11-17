@@ -369,5 +369,205 @@
     "author" : "Baker Lab.",
     "image" : "",
     "update_date" : "2026-06-11"
+    },
+"37":
+    {
+    "name" : "ColabFold AlphaFold2 (latest)",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/AlphaFold2.ipynb",
+    "description" : "Latest upstream ColabFold notebook for protein structure and complex prediction using AlphaFold2 and AlphaFold2-multimer with MMseqs2 MSAs.",
+    "source" : "https://github.com/sokrypton/ColabFold",
+    "author" : "Mirdita et al.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"38":
+    {
+    "name" : "AlphaFold 3 (OpenFold3)",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/AlphaFold3_of3.ipynb",
+    "description" : "Predict protein, RNA, DNA, and small-molecule structures using AlphaFold 3 with the freely available OpenFold3 weights and ColabFold MMseqs2 MSAs.",
+    "source" : "https://github.com/sokrypton/ColabFold",
+    "author" : "S. Ovchinnikov",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"39":
+    {
+    "name" : "ColabFold2 preview",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/ColabFold2_preview.ipynb",
+    "description" : "Predict protein, RNA, DNA and small-molecule structures with AlphaFold 3 and other co-folding model weights through one implementation.",
+    "source" : "https://github.com/sokrypton/ColabFold",
+    "author" : "S. Ovchinnikov",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"40":
+    {
+    "name" : "Boltz-1",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/Boltz1.ipynb",
+    "description" : "Boltz-1: open-source biomolecular structure prediction of proteins, nucleic acids, and ligand complexes (ColabFold beta notebook).",
+    "source" : "https://github.com/jwohlwend/boltz",
+    "author" : "Wohlwend et al.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"41":
+    {
+    "name" : "OmegaFold",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/beta/omegafold.ipynb",
+    "description" : "OmegaFold: high-resolution de novo protein structure prediction from single sequence without MSA.",
+    "source" : "https://github.com/HeliXonProtein/OmegaFold",
+    "author" : "Wu et al.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"42":
+    {
+    "name" : "AMBER relax",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/beta/relax_amber.ipynb",
+    "description" : "Relax predicted protein structures (e.g., AlphaFold models) with the AMBER force field using OpenMM.",
+    "source" : "https://github.com/sokrypton/ColabFold",
+    "author" : "Mirdita et al.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"43":
+    {
+    "name" : "ProteinMPNN",
+    "url" : "https://colab.research.google.com/github/dauparas/ProteinMPNN/blob/main/colab_notebooks/quickdemo.ipynb",
+    "description" : "ProteinMPNN: robust deep learning-based protein sequence design for a given backbone structure.",
+    "source" : "https://github.com/dauparas/ProteinMPNN",
+    "author" : "Dauparas et al.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"44":
+    {
+    "name" : "ProteinMPNN in JAX",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabDesign/blob/main/mpnn/examples/proteinmpnn_in_jax.ipynb",
+    "description" : "ProteinMPNN sequence design implemented in JAX via ColabDesign, with AlphaFold2 validation of designed sequences.",
+    "source" : "https://github.com/sokrypton/ColabDesign",
+    "author" : "S. Ovchinnikov",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"45":
+    {
+    "name" : "AfDesign",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabDesign/blob/v1.1.1/af/design.ipynb",
+    "description" : "AfDesign: backpropagation through AlphaFold for fixed backbone design, hallucination, and binder design.",
+    "source" : "https://github.com/sokrypton/ColabDesign",
+    "author" : "S. Ovchinnikov",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"46":
+    {
+    "name" : "AfDesign peptide binder design",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabDesign/blob/v1.1.1/af/examples/peptide_binder_design.ipynb",
+    "description" : "Design peptide binders against a target protein using AlphaFold-based hallucination in ColabDesign.",
+    "source" : "https://github.com/sokrypton/ColabDesign",
+    "author" : "S. Ovchinnikov",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"47":
+    {
+    "name" : "AF2Rank",
+    "url" : "https://colab.research.google.com/github/sokrypton/ColabDesign/blob/v1.1.1/af/examples/AF2Rank.ipynb",
+    "description" : "AF2Rank: state-of-the-art estimation of protein model accuracy using AlphaFold.",
+    "source" : "https://github.com/jproney/AF2Rank",
+    "author" : "Roney and Ovchinnikov",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"48":
+    {
+    "name" : "ESMFold2",
+    "url" : "https://colab.research.google.com/github/Biohub/esm/blob/main/cookbook/tutorials/esmfold2.ipynb",
+    "description" : "ESMFold2: all-atom structure prediction of proteins, nucleic acids, small-molecule ligands, and their complexes.",
+    "source" : "https://github.com/Biohub/esm",
+    "author" : "EvolutionaryScale",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"49":
+    {
+    "name" : "ESM3 generation",
+    "url" : "https://colab.research.google.com/github/Biohub/esm/blob/main/cookbook/tutorials/esm3_generate.ipynb",
+    "description" : "Generate proteins with ESM3, a generative model reasoning jointly over protein sequence, structure, and function.",
+    "source" : "https://github.com/Biohub/esm",
+    "author" : "EvolutionaryScale",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"50":
+    {
+    "name" : "Protein + Membrane simulations",
+    "url" : "https://colab.research.google.com/github/pablo-arantes/making-it-rain/blob/main/Protein%2BMembranes.ipynb",
+    "description" : "MD simulations of protein and membrane systems using OpenMM and the AMBER force field.",
+    "source" : "https://github.com/pablo-arantes/making-it-rain",
+    "author" : "Arantes P.R.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"51":
+    {
+    "name" : "Glycoprotein simulations (GLYCAM)",
+    "url" : "https://colab.research.google.com/github/pablo-arantes/making-it-rain/blob/main/Glycam.ipynb",
+    "description" : "MD simulations of protein and glycosylated systems using OpenMM and the AMBER/GLYCAM force field.",
+    "source" : "https://github.com/pablo-arantes/making-it-rain",
+    "author" : "Arantes P.R.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"52":
+    {
+    "name" : "AMBER with mutations",
+    "url" : "https://colab.research.google.com/github/pablo-arantes/making-it-rain/blob/main/Amber_mutations.ipynb",
+    "description" : "Mutate protein or nucleic acid structures and run MD simulations of the mutants using OpenMM and the AMBER force field.",
+    "source" : "https://github.com/pablo-arantes/making-it-rain",
+    "author" : "Arantes P.R.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"53":
+    {
+    "name" : "Martini coarse-grained + cg2all",
+    "url" : "https://colab.research.google.com/github/pablo-arantes/making-it-rain/blob/main/Martini%2Bcg2all.ipynb",
+    "description" : "Coarse-grained MD simulations of proteins using OpenMM and the Martini force field, with all-atom reconstruction by cg2all.",
+    "source" : "https://github.com/pablo-arantes/making-it-rain",
+    "author" : "Arantes P.R.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"54":
+    {
+    "name" : "Small molecule MD",
+    "url" : "https://colab.research.google.com/github/pablo-arantes/making-it-rain/blob/main/MD_Small_Molecules.ipynb",
+    "description" : "Geometry optimization of small molecules with TorchANI followed by MD simulation using OpenMM and the GAFF force field.",
+    "source" : "https://github.com/pablo-arantes/making-it-rain",
+    "author" : "Arantes P.R.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"55":
+    {
+    "name" : "Protein with two ligands",
+    "url" : "https://colab.research.google.com/github/pablo-arantes/making-it-rain/blob/main/Protein_2ligands.ipynb",
+    "description" : "MD simulations of a protein with two ligands using OpenMM and the AMBER force field.",
+    "source" : "https://github.com/pablo-arantes/making-it-rain",
+    "author" : "Arantes P.R.",
+    "image" : "",
+    "update_date" : "2026-11-17"
+    },
+"56":
+    {
+    "name" : "Drude polarizable force field",
+    "url" : "https://colab.research.google.com/github/pablo-arantes/making-it-rain/blob/main/Drude.ipynb",
+    "description" : "MD simulations using OpenMM with the Drude polarizable force field.",
+    "source" : "https://github.com/pablo-arantes/making-it-rain",
+    "author" : "Arantes P.R.",
+    "image" : "",
+    "update_date" : "2026-11-17"
     }
 }
