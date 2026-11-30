@@ -569,5 +569,15 @@
     "author" : "Arantes P.R.",
     "image" : "",
     "update_date" : "2026-11-17"
+    },
+"57":
+    {
+    "name" : "SPINDLE",
+    "url" : "https://colab.research.google.com/github/michaellatham77/SPINDLE/blob/main/SPINDLE.ipynb",
+    "description" : "Model-free parameters (S2, tau_e, Rex) with ensemble error bars from R1, R2 and heteronuclear NOE measured at a single static field.",
+    "source" : "https://github.com/michaellatham77/SPINDLE",
+    "author" : "Krise O.E., Latham M.P.",
+    "image" : "",
+    "update_date" : "2026-11-30"
     }
 }
