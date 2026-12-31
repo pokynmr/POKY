@@ -579,5 +579,35 @@
     "author" : "Krise O.E., Latham M.P.",
     "image" : "",
     "update_date" : "2026-11-30"
+    },
+"58":
+    {
+    "name" : "synth-nmr ensemble analysis",
+    "url" : "https://colab.research.google.com/github/elkins-lab/synth-nmr/blob/master/examples/interactive_tutorials/ensemble_nmr_analysis.ipynb",
+    "description" : "Ensemble-averaged NMR observables (chemical shifts, NOEs, RDCs, S2 order parameters) from protein ensembles or MD trajectories with synth-nmr.",
+    "source" : "https://github.com/elkins-lab/synth-nmr",
+    "author" : "Elkins G.",
+    "image" : "",
+    "update_date" : "2026-12-31"
+    },
+"59":
+    {
+    "name" : "IDPFold2",
+    "url" : "https://colab.research.google.com/github/Junjie-Zhu/IDPFold2/blob/main/notebooks/IDPFold2_colab_monomer_preview.ipynb",
+    "description" : "Generate conformational ensembles of monomers with IDPFold2 in Colab.",
+    "source" : "https://github.com/Junjie-Zhu/IDPFold2",
+    "author" : "Zhu J.",
+    "image" : "",
+    "update_date" : "2026-12-31"
+    },
+"60":
+    {
+    "name" : "Boltz2-Notebook",
+    "url" : "https://colab.research.google.com/github/AtharvaTilewale/boltz2-notebook/blob/main/Boltz2.ipynb",
+    "description" : "Guided Colab pipeline for Boltz-2 protein structure prediction and binding affinity analysis.",
+    "source" : "https://github.com/AtharvaTilewale/boltz2-notebook",
+    "author" : "Tilewale A.",
+    "image" : "",
+    "update_date" : "2026-12-31"
     }
 }
